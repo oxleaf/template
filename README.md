@@ -33,15 +33,18 @@ A new Oxleaf repository starts from this template. Remove this section when ever
 3. Install the skills of the [standard set](https://github.com/oxleaf/skills#the-standard-set)
    that fit; `git-conventions` is already here. A third-party skill gets its license notice in
    `.agents/skills/NOTICE.md`.
-4. On GitHub: a ruleset for `main` that blocks deletion and force pushes, "Automatically delete
-   head branches", and the labels of the other repositories
-   (`gh label clone oxleaf/skills --force`). A new public repository gets secret scanning, push
+4. On GitHub, the settings of the other repositories: merge commits only, "Automatically delete
+   head branches", and a ruleset for `main` that blocks deletion and force pushes and requires a
+   pull request with green CI and the approval of a code owner, with a bypass for repository
+   admins. A repository with releases also gets the ruleset for `v*` tags. Copy the labels with
+   `gh label clone oxleaf/skills --force`. A new public repository gets secret scanning, push
    protection and private vulnerability reporting from the organization's defaults.
 5. Once the package is published, add its version badge next to the CI badge.
 
-The contributing guide, the security policy, the issue forms and the pull request template come
-from [`oxleaf/.github`](https://github.com/oxleaf/.github). Add a file of your own only when this
-repository needs a different one.
+`main` is the only long-lived branch; work happens on short-lived `feature/`, `fix/` and `chore/`
+branches, and releases are SemVer tags on `main`. The contributing guide, the security policy, the
+issue forms and the pull request template come from [`oxleaf/.github`](https://github.com/oxleaf/.github).
+Add a file of your own only when this repository needs a different one.
 
 ## License
 
