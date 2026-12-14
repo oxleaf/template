@@ -25,10 +25,11 @@ A new Oxleaf repository starts from this template. Remove this section when ever
 
 1. Replace `REPOSITORY` in this file and in `AGENTS.md` with the repository's name, and write the
    line under the logo and the first paragraph of `AGENTS.md`.
-2. Add `.github/workflows/ci.yml` in the style of the core's
-   [`pr.yml`](https://github.com/oxleaf/cms/blob/main/.github/workflows/pr.yml): actions pinned to a
+2. Add `.github/workflows/ci.yml`, named "CI", in the style of the core's
+   [`ci.yml`](https://github.com/oxleaf/cms/blob/main/.github/workflows/ci.yml): actions pinned to a
    commit, `permissions: contents: read`, `concurrency`, `ubuntu-24.04`, and for Rust the
-   toolchain of `rust-toolchain.toml`. Put its commands under "Checks" in `AGENTS.md`.
+   toolchain of `rust-toolchain.toml` and a job "Dependencies" with `cargo deny check advisories`
+   and `cargo audit`. Put its commands under "Checks" in `AGENTS.md`.
    `.github/dependabot.yml` keeps the pinned actions up to date.
 3. Install the skills of the [standard set](https://github.com/oxleaf/skills#the-standard-set)
    that fit; `git-conventions` is already here. A third-party skill gets its license notice in
