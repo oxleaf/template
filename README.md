@@ -23,6 +23,11 @@
 
 A new Oxleaf repository starts from this template. Remove this section when every step is done.
 
+Building a website? The [site starter](https://github.com/oxleaf/cms/tree/v0.1.0-alpha.5/fixtures/starter)
+is part of the CMS workspace. [Oxleaf 0.1.0-alpha.5](https://github.com/oxleaf/cms/releases/tag/v0.1.0-alpha.5)
+uses Laravel Rust `0.4.0`. For Inertia, install `@oxleaf/core` and either `@oxleaf/vue` or
+`@oxleaf/react` at the same version as the `oxleaf` crate.
+
 1. Replace `REPOSITORY` in this file and in `AGENTS.md` with the repository's name, and write the
    line under the logo and the first paragraph of `AGENTS.md`.
 2. Add `.github/workflows/ci.yml`, named "CI", in the style of the core's
